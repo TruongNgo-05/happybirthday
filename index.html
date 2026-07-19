@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chúc Mừng Sinh Nhật 🎂</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <canvas id="confetti-canvas"></canvas>
+    <div class="stars"></div>
+    <div class="fairy-lights" id="fairyLights"></div>
+    <div class="balloons" id="balloons"></div>
+
+    <div class="wrap">
+      <span class="eyebrow">Một ngày đặc biệt</span>
+      <h1 class="title">Chúc Mừng Sinh Nhật!</h1>
+
+      <div class="name-input-row">
+        <span
+          id="nameDisplay"
+          class="display"
+          style="
+            font-weight: 700;
+            font-size: clamp(1.4rem, 4vw, 2rem);
+            color: var(--pink);
+          "
+        ></span>
+      </div>
+      <div class="name-input-row">
+        <span
+          id="nameDisplay"
+          class="display"
+          style="
+            font-weight: 700;
+            font-size: clamp(1.4rem, 4vw, 2rem);
+            color: var(--pink);
+          "
+        ></span>
+        <div class="name-input-row">
+          <span
+            id="nameDisplay"
+            class="display"
+            style="
+              font-weight: 700;
+              font-size: clamp(1.4rem, 4vw, 2rem);
+              color: var(--pink);
+            "
+          ></span>
+          <div id="birthdayDisplay" class="birthday-display"></div>
+        </div>
+      </div>
+      <p class="subtitle">
+        Hôm nay là ngày của cậu — ngày để được yêu thương, được chiều chuộng, và
+        được nhắc rằng cậu tuyệt vời như thế nào. Mình đã chuẩn bị một chiếc
+        bánh nhỏ, hãy nhắm mắt, ước một điều, rồi thổi nến nhé!
+      </p>
+
+      <div class="cake-stage">
+        <div class="candles" id="candles"></div>
+        <div class="cake">
+          <div class="tier top"><div class="drip"></div></div>
+          <div class="tier middle"><div class="drip"></div></div>
+          <div class="tier bottom"><div class="drip"></div></div>
+        </div>
+      </div>
+
+      <p class="hint" id="hint">
+        Bấm nút bên dưới để thổi nến (mỗi lần bấm sẽ tắt một ngọn) 🕯️
+      </p>
+      <button class="blow-btn" id="blowBtn">Thổi nến 💨</button>
+
+      <div class="wish-panel" id="wishPanel">
+        <h2 id="wishName">Gửi cậu,</h2>
+        <p>
+          Chúc mừng sinh nhật! Mong năm nay của cậu tràn đầy những điều nhỏ bé
+          khiến cậu mỉm cười mỗi ngày, những người bạn luôn ở bên khi cần, và đủ
+          can đảm để theo đuổi những điều cậu thật sự muốn. Cảm ơn cậu vì đã
+          luôn là chính mình — đó là món quà lớn nhất rồi. Chúc mọi điều ước hôm
+          nay sẽ thành hiện thực nhé! 🎉
+        </p>
+      </div>
+
+      <p class="signature">
+        — với tất cả sự trân trọng, gửi đến người bạn thân nhất
+      </p>
+
+      <h2 class="gallery-title">📸 Những khoảnh khắc đáng nhớ</h2>
+      <div class="gallery" id="gallery"></div>
+
+      <footer>Chạm vào màn hình cũng sẽ có confetti rơi đó 🎊</footer>
+    </div>
+
+    <div class="lightbox" id="lightbox">
+      <img id="lightboxImg" src="" alt="" />
+    </div>
+
+    <audio id="bgMusic" src="HappyBirthday.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
