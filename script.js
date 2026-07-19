@@ -1,8 +1,7 @@
 // ====== CHỈNH TÊN BẠN THÂN Ở ĐÂY ======
-const FRIEND_NAME = "Lại Thị Phương";
+const FRIEND_NAME = "Bạn Lại Thị Phương";
 // =======================================
 document.getElementById("nameDisplay").textContent = FRIEND_NAME;
-
 // ====== CHỈNH NGÀY SINH Ở ĐÂY (định dạng YYYY-MM-DD) ======
 const BIRTHDAY_DATE = "2005-07-22"; // ví dụ: 15/08/2000
 // =============================================================
@@ -40,16 +39,14 @@ if (birthdayEl) {
     "Sinh nhật: " + formatBirthday(BIRTHDAY_DATE) + " · " + age + " tuổi";
 }
 // =======================================
-document.getElementById("nameDisplay").textContent = FRIEND_NAME;
-
 // ====== CHỈNH ẢNH KỶ NIỆM Ở ĐÂY ======
 // Đặt các file ảnh cùng thư mục với file HTML này, rồi điền tên file vào src.
 // Chưa có ảnh thì cứ để nguyên, khung sẽ hiện màu placeholder dễ thương.
 const PHOTOS = [
-  { src: "anh1.jpg" },
-  { src: "anh2.jpg" },
-  { src: "anh3.jpg" },
-  { src: "anh4.jpg" },
+  { src: "assets/img/1.jpg", caption: "Khoảnh khắc đầu tiên" },
+  { src: "assets/img/2.jpg", caption: "Khoảnh khắc đáng nhớ" },
+  { src: "assets/img/3.jpg", caption: "Một ngày đặc biệt" },
+  { src: "assets/img/4.jpg", caption: "Tựa như ước mơ" },
 ];
 // =======================================
 
